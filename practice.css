@@ -1,42 +1,122 @@
 *{
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+    box-sizing:border-box;
 
 }
-body.html{
+body,html{
     height:100%;
     width:100%;
-}
-body{
-    background-color:antiquewhite
-}
-header{
-    background-color: rgb(131, 236, 236);
-    display: flex;
-    gap:8px;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.container{
-     display: flex;
-    gap:20px;
-    align-items: center;
-    justify-content: space-around; 
-}
-
-   
-#logo{
-  
-  margin:5px 0px 0px 100px;
     
 }
-.headicon{
-    padding:20px 0px 20px 0px;
-    font-size:15px;
-    /* margin-left:15px; */
+main{
+    height:100%;
+    background-color: rgb(4, 4, 4);
+    width:100%;
+    display: grid;
+    grid-template-columns: 22% 17% 9% 26% 22% ;
+    grid-template-rows:25% 25% 10% 15% 20%;
+    gap:13px;
+    grid-template-areas:
+    "top1 top2 top2 top3 top4"
+    " top1 top5 top5 top5 top4"
+    "top6 top5 top5 top5 top4"
+    " top6 top5 top5 top5 top7"
+    " top6 top8 top9 top9 top7"
+    
+    ;
+    
+    
+
+
 }
-.headright{
-    margin-right:80px;
+.top1{
+    grid-area:top1;
+    background-color: rgb(48, 9, 158);
 }
+
+.top2{
+    grid-area:top2;
+    background-color: rgb(230, 12, 194);
+}
+.top3{
+    grid-area:top3;
+    background-color: rgb(6, 115, 232);
+}
+.top4{
+    grid-area:top4;
+    background-color: rgb(102, 15, 224);
+}
+.top5{
+    grid-area:top5;
+    background-color: rgb(230, 126, 8);
+}
+.top6{
+    grid-area:top6;
+    background-color: rgb(238, 5, 24);
+}
+.top7{
+    grid-area:top7;
+    background-color: rgb(173, 216, 15);
+}
+
+.top8{
+    grid-area:top8;
+    background-color: rgb(183, 8, 227);
+}
+.top9{
+    grid-area:top9;
+    background-color: rgb(17, 248, 44);
+}
+/*nav{
+     background-color: rgb(122, 192, 25); 
+     min-height:100%;
+    width: 100%;
+    display:grid;
+    gap:10px;
+    grid-template-columns: 1fr 2.5fr ;
+    grid-template-rows:1fr 3fr 1fr .5fr; 
+
+    grid-template-areas:
+    "footer footer1 centerRight"
+    "top   top centerRight"
+     
+    ;
+
+    
+}nav .top{
+    background-color: rgb(146, 79, 51);
+    /* grid-area:top; 
+    border-radius: 5px;
+    grid-column-start: 1;
+    grid-column-end: 3;  
+}
+nav .center{
+    /* grid-area:center; 
+    grid-column-start: 1;
+    grid-column-end: 2;
+    background-color: blue;
+    border-radius: 15px;
+}
+nav .centerRight{
+    /* grid-area:centerRight; 
+    background-color: rgb(206, 131, 26);
+    grid-column-start: 2;
+    grid-column-end: 3;
+    border-radius: 15px;
+}
+nav .footer{
+    /* grid-area:footer; 
+     grid-column-start: 1;
+    grid-column-end: 3;
+    background-color: rgb(13, 139, 83);
+    border-radius: 15px;
+}
+nav .footer1{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    border-radius: 15px;
+    /* grid-area:footer1; 
+    background-color: orange;
+
+} */
